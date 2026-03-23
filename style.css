@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.chegada {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    position: relative;
+    text-align: center;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    width: 300px;
+}
+
+.container::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: rgb(6, 6, 80);
+    transition: width 0.4s;
+}
+
+.container:hover::after {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: rgb(0, 0, 0);
+}
+
+.container h1 {
+    margin: 15px 0 5px;
+}
+
+.container h2 {
+    margin: 0;
+    font-size: 16px;
+    color: gray;
+}
+
+.botao {
+    position: relative;
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #4facfe;
+    color: white;
+    text-decoration: none;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.botao::after {
+    content: "";
+    position: absolute;
+    background-color: #3e135a;
+    z-index: 0;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 0;
+    border-radius: 10px;
+    transition: width 0.4s;
+}
+
+.botao:hover::after {
+    width: 100%;
+}
+
+.principal a {
+    display: block;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+.curriculo {
+    background: linear-gradient(#4facfe, #00f2fe);
+    padding-bottom: 40px;
+}
+
+header {
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.caixa {
+    background: white;
+    margin: 30px auto;
+    padding: 20px;
+    width: 80%;
+    max-width: 700px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.caixa h2 {
+    position: absolute;
+    top: -15px;
+    left: 20px;
+    background: white;
+    padding: 0 10px;
+    font-size: 18px;
+}
+
+.dados {
+    border-left: 5px solid #2196f3;
+}
+
+.formacao {
+    border-left: 5px solid #934ed4;
+}
+
+.experiencia {
+    border-left: 5px solid #3e135a;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #f0f0f0;
+}
